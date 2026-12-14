@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" width="360" height="64">
+  <rect x="8" y="12" width="344" height="38" rx="19" fill="#334155" stroke="#0F172A" stroke-width="3"/>
+  <rect x="16" y="18" width="328" height="26" rx="13" fill="#1E293B"/>
+  <line x1="28" y1="15" x2="332" y2="15" stroke="#94A3B8" stroke-width="3" stroke-dasharray="14 10"/>
+  <g id="gear-1" transform="translate(36,31)"><circle r="11" fill="#94A3B8" stroke="#0F172A" stroke-width="2.2"/><line x1="-8" y1="0" x2="8" y2="0" stroke="#0F172A" stroke-width="2"/><line x1="0" y1="-8" x2="0" y2="8" stroke="#0F172A" stroke-width="2"/><circle r="4" fill="#0F172A"/></g>
+  <g id="gear-2" transform="translate(132,31)"><circle r="11" fill="#94A3B8" stroke="#0F172A" stroke-width="2.2"/><line x1="-8" y1="0" x2="8" y2="0" stroke="#0F172A" stroke-width="2"/><line x1="0" y1="-8" x2="0" y2="8" stroke="#0F172A" stroke-width="2"/><circle r="4" fill="#0F172A"/></g>
+  <g id="gear-3" transform="translate(228,31)"><circle r="11" fill="#94A3B8" stroke="#0F172A" stroke-width="2.2"/><line x1="-8" y1="0" x2="8" y2="0" stroke="#0F172A" stroke-width="2"/><line x1="0" y1="-8" x2="0" y2="8" stroke="#0F172A" stroke-width="2"/><circle r="4" fill="#0F172A"/></g>
+  <g id="gear-4" transform="translate(324,31)"><circle r="11" fill="#94A3B8" stroke="#0F172A" stroke-width="2.2"/><line x1="-8" y1="0" x2="8" y2="0" stroke="#0F172A" stroke-width="2"/><line x1="0" y1="-8" x2="0" y2="8" stroke="#0F172A" stroke-width="2"/><circle r="4" fill="#0F172A"/></g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 144" width="128" height="144">
+  <!-- PyBot-10 High-Detail Rigged Vector | State: idle | Stroke: 2.5px #0F172A | Light: Top-Left 45deg -->
+  <defs>
+    <linearGradient id="metalBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="safetyHelmet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="visorDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+  <g id="shadow">
+    <ellipse cx="64" cy="134" rx="29" ry="6.5" fill="#020617" opacity="0.34"/>
+  </g>
+  <g id="fx-layer">
+  </g>
+  <g id="robot-root">
+    <g id="legs">
+      <rect x="46" y="109" width="12" height="20" rx="5" fill="#475569" stroke="#0F172A" stroke-width="2.5"/>
+      <rect x="70" y="109" width="12" height="20" rx="5" fill="#475569" stroke="#0F172A" stroke-width="2.5"/>
+      <rect x="41" y="123" width="20" height="9" rx="4.5" fill="#1E293B" stroke="#0F172A" stroke-width="2.5"/>
+      <rect x="67" y="123" width="20" height="9" rx="4.5" fill="#1E293B" stroke="#0F172A" stroke-width="2.5"/>
+    </g>
+    <g id="arm-left">
+      <rect x="21" y="81" width="15" height="27" rx="7.5" fill="#94A3B8" stroke="#0F172A" stroke-width="2.5"/>
+      <line x1="25" y1="86" x2="25" y2="101" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+      <circle cx="28.5" cy="109" r="5.5" fill="#F59E0B" stroke="#0F172A" stroke-width="2.2"/>
+    </g>
+    <g id="arm-right">
+      <rect x="92" y="81" width="15" height="27" rx="7.5" fill="#94A3B8" stroke="#0F172A" stroke-width="2.5"/>
+      <line x1="96" y1="86" x2="96" y2="101" stroke="#E2E8F0" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+      <circle cx="99.5" cy="109" r="5.5" fill="#F59E0B" stroke="#0F172A" stroke-width="2.2"/>
+    </g>
+    <g id="torso">
+      <rect x="35" y="77" width="58" height="39" rx="13" fill="url(#metalBody)" stroke="#0F172A" stroke-width="2.5"/>
+      <path d="M41 81 H87" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" opacity="0.8"/>
+      <rect x="44" y="86" width="40" height="20" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1.6"/>
+      <circle cx="53" cy="96" r="4" fill="#38BDF8"/>
+      <rect x="61" y="92" width="4" height="8" rx="2" fill="#38BDF8" opacity="0.85"/>
+      <rect x="67" y="90" width="4" height="10" rx="2" fill="#34D399" opacity="0.85"/>
+      <rect x="73" y="93" width="4" height="7" rx="2" fill="#FBBF24" opacity="0.85"/>
+    </g>
+    <g id="head">
+      <g id="antenna">
+        <line x1="64" y1="28" x2="64" y2="15" stroke="#0F172A" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="64" cy="12" r="6.5" fill="#38BDF8" stroke="#0F172A" stroke-width="2.5"/>
+        <circle cx="62" cy="10" r="2" fill="#FFFFFF" opacity="0.9"/>
+      </g>
+      <path d="M34 44 C34 25 94 25 94 44 Z" fill="url(#safetyHelmet)" stroke="#0F172A" stroke-width="2.5"/>
+      <path d="M44 33 Q54 29 62 31" fill="none" stroke="#FEF9C3" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+      <rect x="29" y="40" width="70" height="7.5" rx="3.75" fill="#F59E0B" stroke="#0F172A" stroke-width="2.5"/>
+      <rect x="33" y="44" width="62" height="34" rx="12" fill="url(#metalBody)" stroke="#0F172A" stroke-width="2.5"/>
+      <rect x="27" y="54" width="6" height="14" rx="3" fill="#64748B" stroke="#0F172A" stroke-width="2.2"/>
+      <rect x="95" y="54" width="6" height="14" rx="3" fill="#64748B" stroke="#0F172A" stroke-width="2.2"/>
+      <g id="visor">
+        <rect x="40" y="49" width="48" height="24" rx="7.5" fill="url(#visorDark)"/>
+        <path d="M43 51.5 L57 51.5 L47 61.5 L43 61.5 Z" fill="#FFFFFF" opacity="0.12"/>
+      </g>
+      <g id="eyes">
+        <circle cx="53" cy="57" r="5" fill="#38BDF8"/>
+        <circle cx="75" cy="57" r="5" fill="#38BDF8"/>
+        <circle cx="54.8" cy="55.2" r="1.8" fill="#FFFFFF"/>
+        <circle cx="76.8" cy="55.2" r="1.8" fill="#FFFFFF"/>
+        <path d="M57.5 66 Q64 70.5 70.5 66" fill="none" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>

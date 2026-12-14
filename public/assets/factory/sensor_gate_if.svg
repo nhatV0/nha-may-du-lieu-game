@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" width="120" height="100">
+  <rect x="44" y="8" width="32" height="24" rx="6" fill="#7C3AED" stroke="#0F172A" stroke-width="2.5"/>
+  <text x="60" y="25" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="800" fill="#FFFFFF">if</text>
+  <polygon points="48,32 72,32 82,66 38,66" fill="#A78BFA" opacity="0.22"/>
+  <rect x="14" y="66" width="38" height="22" rx="6" fill="#10B981" stroke="#0F172A" stroke-width="2.5"/>
+  <text x="33" y="81" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="800" fill="#0F172A">True</text>
+  <rect x="68" y="66" width="38" height="22" rx="6" fill="#EF4444" stroke="#0F172A" stroke-width="2.5"/>
+  <text x="87" y="81" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="800" fill="#FFFFFF">False</text>
+</svg>

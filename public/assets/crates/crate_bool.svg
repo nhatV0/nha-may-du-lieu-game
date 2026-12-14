@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <defs><linearGradient id="gBool" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#C4B5FD"/><stop offset="100%" stop-color="#7C3AED"/></linearGradient></defs>
+  <polygon points="40,7 73,40 40,73 7,40" fill="url(#gBool)" stroke="#0F172A" stroke-width="2.5"/>
+  <polygon points="40,16 64,40 40,64 16,40" fill="#EDE9FE" opacity="0.35"/>
+  <text x="40" y="45" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="800" fill="#0F172A">True</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 68" width="180" height="68">
+  <rect x="4" y="10" width="172" height="52" rx="10" fill="#1E293B" stroke="#0F172A" stroke-width="2.5"/>
+  <rect x="12" y="18" width="34" height="30" rx="5" fill="#FB7185" stroke="#0F172A" stroke-width="2"/>
+  <rect x="52" y="18" width="34" height="30" rx="5" fill="#FB7185" stroke="#0F172A" stroke-width="2"/>
+  <rect x="92" y="18" width="34" height="30" rx="5" fill="#FB7185" stroke="#0F172A" stroke-width="2"/>
+  <rect x="132" y="18" width="34" height="30" rx="5" fill="#334155" stroke="#64748B" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="29" y="38" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="800" fill="#0F172A">10</text>
+  <text x="69" y="38" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="800" fill="#0F172A">25</text>
+  <text x="109" y="38" text-anchor="middle" font-family="Consolas, monospace" font-size="14" font-weight="800" fill="#0F172A">40</text>
+  <text x="29" y="59" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94A3B8">[0]</text>
+  <text x="69" y="59" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94A3B8">[1]</text>
+  <text x="109" y="59" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94A3B8">[2]</text>
+  <text x="149" y="59" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#94A3B8">[3]</text>
+</svg>
