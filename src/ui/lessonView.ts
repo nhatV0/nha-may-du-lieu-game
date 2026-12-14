@@ -729,9 +729,7 @@ export class LessonView {
     if (this.stage === 2) {
       return this.lesson.stage2.lines.map((ln) => (ln.editable ? this.debugSelections[ln.lineNo] : ln.text));
     }
-    return this.freeCode.replace(/
-/g, '').split('
-');
+    return this.freeCode.replace(/\r/g, '').split('\n');
   }
 
   private clearSimTimers(): void {
